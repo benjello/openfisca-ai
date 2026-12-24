@@ -1,5 +1,12 @@
 # OpenFisca AI
 
+> **Archived (December 2026).** This toolkit is no longer maintained. An audit
+> (24 December 2026) found it little used and some checks unreliable (packages
+> with several parameter trees, node files). Parameter checks for the legislation
+> explorer now live in the country models' CI and in the OpenFisca json-model
+> rules used by the viewer. The repository stays readable; the open pull request
+> #1 is kept for reference.
+
 A reusable toolkit for [OpenFisca](https://openfisca.org) country packages:
 methodology guides, validation tools, configuration helpers, and (alpha) agent
 scaffolding. Designed to be **added as a dependency** to any OpenFisca country
